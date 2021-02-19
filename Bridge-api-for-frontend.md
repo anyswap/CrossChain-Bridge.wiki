@@ -78,9 +78,45 @@ https://bridgeapi.anyswap.exchange/v2/register/0xC03033d8b833fF7ca08BF2A58C9BC9d
 ```
 The P2SH btc address is receive account's deposit address. After deposit BTC to the p2sh address(more then 1 confirm), receive account will get anyBTC token on ethereum.
 
+### 3. Get deposit status
+
+https://bridgeapi.anyswap.exchange/v2/getHashStatus/receiveAccount/txHash/chainID/coin/txType
+
+Example: get the bitcoin deposit transaction status.
+
+https://bridgeapi.anyswap.exchange/v2/getHashStatus/0x4e96b1d50f77c99f0e1dF50D75Aeec6edb124250/844e69f3fd34d294e0c7511d633f63eb533b9c9c5d6340cfd05c82d52d26c55d/1/BTC/0
+
+```
+{
+ "msg":"Success",
+    "info":{
+        "pairid":"btc",
+        "txid":"844e69f3fd34d294e0c7511d633f63eb533b9c9c5d6340cfd05c82d52d26c55d",
+        "txto":"",
+        "txheight":668778,
+        "txtime":1612287325,
+        "from":"1NDyJtNTjmwk5xPNhjgAMu4HDHigtobu1s",
+        "to":"3FXnhVBVUhTeqYyh8LMianFrzHWU4WBwN6",
+        "bind":"0x4e96b1d50f77c99f0e1dF50D75Aeec6edb124250",
+        "value":"8464276",
+        "swaptx":"0x99d6c15e599e2c49f49d629676fe1b43ed0f7ca68186ae4026880bd1d6c8ff1e",
+        "swapheight":11778287,
+        "swaptime":1612288529,
+        "swapvalue":"8464276",
+        "swaptype":1,
+        "swapnonce":46,
+        "status":10,
+        "statusmsg":"MatchTxStable",
+        "timestamp":1612288856,
+        "memo":"",
+        "confirmations":107031
+    }
+}
+```
+
 ## Withdraw
 
-Withdraw anyBTC(ethereum) to bitcoin network need to call the anyBTC contract's `Swapout` api.
+### 1. Withdraw anyBTC(ethereum) to bitcoin network need to call the anyBTC contract's `Swapout` api.
 
 ```
     amount: withdraw btc amount.
@@ -94,3 +130,38 @@ anyBTC contract code: [here](https://etherscan.io/address/0x51600B0CfF6Bbf79E776
 
 After the anyBTC swapout transaction confirmed, withdraw BTC address will receive BTC on bitcoin network.
 
+### 2. Get the withdraw transaction status.
+
+https://bridgeapi.anyswap.exchange/v2/getWithdrawHashStatus/receiveAccount/txHash/chainID/coin/txType
+
+Example: get the bitcoin withdraw transaction status.
+
+https://bridgeapi.anyswap.exchange/v2/getWithdrawHashStatus/1NWt7rjtjRXN7iGA51qnfEe1uosdPEcQnQ/0xe20921404818db879c179c1c968936e1aee34040abdc0cd215c4721d41f54fb2/1/BTC/1
+
+```
+{
+    "msg":"Success",
+    "info":{
+        "pairid":"btc",
+        "txid":"0xe20921404818db879c179c1c968936e1aee34040abdc0cd215c4721d41f54fb2",
+        "txto":"0x51600b0cff6bbf79e7767158c41fd15e968ec404",
+        "txheight":11778311,
+        "txtime":1612288744,
+        "from":"0x4e96b1d50f77c99f0e1df50d75aeec6edb124250",
+        "to":"0x51600b0cff6bbf79e7767158c41fd15e968ec404",
+        "bind":"1NWt7rjtjRXN7iGA51qnfEe1uosdPEcQnQ",
+        "value":"8464276",
+        "swaptx":"7586ad501ae1e20ba5ee0d2b26bcfe65ba0aa98cf8228481566d7c8a7c0179e4",
+        "swapheight":668782,
+        "swaptime":1612290997,
+        "swapvalue":"8264276",
+        "swaptype":2,
+        "swapnonce":0,
+        "status":10,
+        "statusmsg":"MatchTxStable",
+        "timestamp":1612292043,
+        "memo":"",
+        "confirmations":2430
+    }
+}
+```
