@@ -60,7 +60,7 @@ Get more bridge config info [here](https://github.com/anyswap/CrossChain-Bridge/
 
 ### 2. Register account and get deposit address.
 
-https://bridgeapi.anyswap.exchange/v2/register/receiveAccount/chainID/coinType
+https://bridgeapi.anyswap.exchange/v2/register/receiveAccount/chainID/pairID
 
 Example: get the bitcoin deposit address.
 
@@ -80,7 +80,7 @@ The P2SH btc address is receive account's deposit address. After deposit BTC to 
 
 ### 3. Get deposit status
 
-https://bridgeapi.anyswap.exchange/v2/getHashStatus/receiveAccount/txHash/chainID/coin/txType
+https://bridgeapi.anyswap.exchange/v2/getHashStatus/receiveAccount/txHash/chainID/pairID/txType
 
 Example: get the bitcoin deposit transaction status.
 
@@ -132,7 +132,7 @@ After the anyBTC swapout transaction confirmed, withdraw BTC address will receiv
 
 ### 2. Get the withdraw transaction status.
 
-https://bridgeapi.anyswap.exchange/v2/getWithdrawHashStatus/receiveAccount/txHash/chainID/coin/txType
+https://bridgeapi.anyswap.exchange/v2/getWithdrawHashStatus/receiveAccount/txHash/chainID/PairID/txType
 
 Example: get the bitcoin withdraw transaction status.
 
