@@ -2,7 +2,7 @@
 
 This API used for anyswap bridge frontend.
 
-Endpoint: 
+API URL: 
     https://bridgeapi.anyswap.exchange/v2/
 
 
@@ -11,6 +11,13 @@ Endpoint:
 ### 1. Get the bridge info.
 
 https://bridgeapi.anyswap.exchange/v2/serverInfo/chainid
+| **Mainnet** | **chainID** |
+| --- | --- |
+| Ethereum | 1 |
+| BSC | 56 |
+| HECO | 128 |
+| Fantom | 250 |
+| Fusion | 32659 
 
 Example: get the ethereum bridge info.
 
