@@ -174,3 +174,77 @@ https://bridgeapi.anyswap.exchange/v2/getWithdrawHashStatus/1NWt7rjtjRXN7iGA51qn
     }
 }
 ```
+
+## History
+
+Get the deposit and withdraw history by account.
+
+https://bridgeapi.anyswap.exchange/v2/swapin/history/account/chainId/fromChainId/pairid?offset=0&limit=100
+
+Example: get usdc to fantom deposit history by account.
+
+https://bridgeapi.anyswap.exchange/v2/swapin/history/0x2D407dDb06311396fE14D4b49da5F0471447d45C/250/1/usdcv2?offset=0&limit=100
+
+```
+{
+    "msg":"Success",
+    "info":[
+        {
+            "pairid":"usdcv2",
+            "txid":"0xfbafd17a5a59ff880e76ddb480ce3bce70e6ecc732e1670b9695cfc34ab82281",
+            "txto":"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "txheight":11895407,
+            "txtime":1613845524,
+            "from":"0x2d407ddb06311396fe14d4b49da5f0471447d45c",
+            "to":"0xc564ee9f21ed8a2d8e7e76c085740d5e4c5fafbe",
+            "bind":"0x2d407ddb06311396fe14d4b49da5f0471447d45c",
+            "value":"20000000000",
+            "swaptx":"0x10c13479d2bb544725f7fc3eb1b3bb3de9668909c68cbbec749622a0a4e5e6d4",
+            "swapheight":2337021,
+            "swaptime":1613914551,
+            "swapvalue":"19980000000",
+            "swaptype":1,
+            "swapnonce":13,
+            "status":10,
+            "statusmsg":"MatchTxStable",
+            "timestamp":1613914741,
+            "memo":"",
+            "confirmations":49391
+        }
+    ]
+}
+```
+
+Example: get all tokens from ethereum to fantom withdraw history by account.
+
+https://bridgeapi.anyswap.exchange/v2/swapout/history/0x2D407dDb06311396fE14D4b49da5F0471447d45C/250/1/allv2?offset=0&limit=100
+
+```
+{
+    "msg":"Success",
+    "info":[
+        {
+            "pairid":"daiv2",
+            "txid":"0x21b0ff5c8777340461ce2800aa1783c98e9e88e274c6f556c770ac607b15b752",
+            "txto":"0x8d11ec38a3eb5e956b052f67da8bdc9bef8abf3e",
+            "txheight":2321623,
+            "txtime":1613848873,
+            "from":"0x2d407ddb06311396fe14d4b49da5f0471447d45c",
+            "to":"0x8d11ec38a3eb5e956b052f67da8bdc9bef8abf3e",
+            "bind":"0x2D407dDb06311396fE14D4b49da5F0471447d45C",
+            "value":"100000000000000000000",
+            "swaptx":"0x1ddd0a4d083a58954db54b44f1cb2d0d0d5ba9689a31aa410ba1374997c95ff4",
+            "swapheight":11895693,
+            "swaptime":1613849057,
+            "swapvalue":"85000000000000000000",
+            "swaptype":2,
+            "swapnonce":5,
+            "status":10,
+            "statusmsg":"MatchTxStable",
+            "timestamp":1613849259,
+            "memo":"",
+            "confirmations":17101
+        }
+    ]
+}
+```
