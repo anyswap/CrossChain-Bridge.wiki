@@ -67,6 +67,8 @@ Get more bridge config info [here](https://github.com/anyswap/CrossChain-Bridge/
 
 ### 2. Register account and get deposit address.
 
+This API used for new account, just need to call one time before first deposit on one bridge.
+
 https://bridgeapi.anyswap.exchange/v2/register/receiveAccount/chainID/pairID
 
 Example: get the bitcoin deposit address.
