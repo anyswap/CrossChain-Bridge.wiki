@@ -89,7 +89,7 @@ The P2SH btc address is receive account's deposit address. After deposit BTC to 
 
 ### 3. Get deposit status
 
-https://bridgeapi.anyswap.exchange/v2/getHashStatus/receiveAccount/txHash/chainID/pairID/txType
+https://bridgeapi.anyswap.exchange/v2/getHashStatus/receiveAccount/txHash/chainID/pairID/srcChainID
 
 Example: get the bitcoin deposit transaction status.
 
@@ -141,7 +141,7 @@ After the anyBTC swapout transaction confirmed, withdraw BTC address will receiv
 
 ### 2. Get the withdraw transaction status.
 
-https://bridgeapi.anyswap.exchange/v2/getWithdrawHashStatus/receiveAccount/txHash/chainID/PairID/txType
+https://bridgeapi.anyswap.exchange/v2/getWithdrawHashStatus/receiveAccount/txHash/chainID/PairID/srcChainID
 
 Example: get the bitcoin withdraw transaction status.
 
