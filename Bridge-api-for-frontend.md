@@ -15,9 +15,12 @@ https://bridgeapi.anyswap.exchange/v2/serverInfo/chainid
 | --- | --- |
 | Ethereum | 1 |
 | BSC | 56 |
+| xDai | 100 |
 | HECO | 128 |
+| Matic | 137 |
 | Fantom | 250 |
-| Fusion | 32659 
+| Fusion | 32659 |
+
 
 Example: get the ethereum bridge info.
 
