@@ -19,16 +19,19 @@ Bridge interface:
 ### 1. Get the bridge info.
 
 https://bridgeapi.anyswap.exchange/v2/serverInfo/chainid
-| **Mainnet** | **chainID** |
-| --- | --- |
-| Ethereum | 1 |
-| BSC | 56 |
-| xDai | 100 |
-| HECO | 128 |
-| Matic | 137 |
-| Fantom | 250 |
-| Fusion | 32659 |
-| Avax | 43114 |
+| **No.** | **Mainnet** | **chainID** |
+| --- | --- | --- |
+| 1 | Ethereum | 1 |
+| 2 | BSC | 56 |
+| 3 | xDai | 100 |
+| 4 | HECO | 128 |
+| 5 | Matic | 137 |
+| 6 | Fantom | 250 |
+| 7 | Fusion | 32659 |
+| 8 | Avax | 43114 |
+| 9 | Bitocin | BTC |
+| 10 | Litecoin | LTC |
+| 11 | Blocknet | BLOCK |
 
 
 Example: get the ethereum bridge info.
