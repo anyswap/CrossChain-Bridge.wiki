@@ -28,6 +28,7 @@ https://bridgeapi.anyswap.exchange/v2/serverInfo/chainid
 | Matic | 137 |
 | Fantom | 250 |
 | Fusion | 32659 |
+| Avax | 43114 |
 
 
 Example: get the ethereum bridge info.
