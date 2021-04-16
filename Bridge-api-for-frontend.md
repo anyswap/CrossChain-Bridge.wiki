@@ -14,11 +14,8 @@ Bridge interface:
 
    Nerve https://app.nerve.fi/bridge
 
-## Deposit
+## Chains supported
 
-### 1. Get the bridge info.
-
-https://bridgeapi.anyswap.exchange/v2/serverInfo/chainid
 | **No.** | **Mainnet** | **chainID** |
 | --- | --- | --- |
 | 1 | Ethereum | 1 |
@@ -33,6 +30,12 @@ https://bridgeapi.anyswap.exchange/v2/serverInfo/chainid
 | 10 | Litecoin | LTC |
 | 11 | Blocknet | BLOCK |
 
+
+## Deposit
+
+### 1. Get the bridge info.
+
+https://bridgeapi.anyswap.exchange/v2/serverInfo/chainid
 
 Example: get the ethereum bridge info.
 
