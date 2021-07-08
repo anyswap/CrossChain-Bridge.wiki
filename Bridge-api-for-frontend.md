@@ -83,7 +83,7 @@ Example: get the ethereum bridge info.
 ```
 Get more bridge config info [here](https://github.com/anyswap/CrossChain-Bridge/blob/master/params/config-example.toml).
 
-### 2. Register account and get deposit address.
+### 2. Register account and get deposit address(only btc-like coins).
 
 This API used for new account, just need to call one time before first deposit on one bridge.
 
