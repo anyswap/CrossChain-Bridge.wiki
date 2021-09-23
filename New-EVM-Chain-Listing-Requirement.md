@@ -5,6 +5,8 @@
 - Support Metamask wallet
 - Support EVM and solidity compiler >= 0.8.4
 - Same address format as ethereum
+- Support JSON RPC and Websocket
+
 
 ## Chain config
 
@@ -20,7 +22,6 @@
 - Testnet faucet
 - Support web3.js
 - Support Truffle 
-- Support json rpc and websocket
 - Instruction for running fullnode/validator
 - Finalization strategy (e.g. 12 block confirmations for Ethereum)
 - Notable differences from Ethereum
