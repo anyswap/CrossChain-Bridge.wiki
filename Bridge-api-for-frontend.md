@@ -83,7 +83,7 @@ Example: get the ethereum bridge info.
 ```
 Get more bridge config info [here](https://github.com/anyswap/CrossChain-Bridge/blob/master/params/config-example.toml).
 
-### 2. Register account and get deposit address(only btc-like coins).
+### 2. Register account and get deposit address(only for btc-like coins).
 
 This API used for new account, just need to call one time before first deposit on one bridge.
 
@@ -107,7 +107,11 @@ The P2SH btc address is receive account's deposit address. After deposit BTC to 
 
 ### 3. Get deposit status
 
-https://bridgeapi.anyswap.exchange/v2/getHashStatus/receiveAccount/txHash/chainID/pairID/srcChainID
+This transaction status update every 60s.
+
+https://bridgeapi.anyswap.exchange/v2/history/details?params=844e69f3fd34d294e0c7511d633f63eb533b9c9c5d6340cfd05c82d52d26c55d
+
+Old API: https://bridgeapi.anyswap.exchange/v2/getHashStatus/receiveAccount/txHash/chainID/pairID/srcChainID
 
 Example: get the bitcoin deposit transaction status.
 
@@ -159,7 +163,11 @@ After the anyBTC swapout transaction confirmed, withdraw BTC address will receiv
 
 ### 2. Get the withdraw transaction status.
 
-https://bridgeapi.anyswap.exchange/v2/getWithdrawHashStatus/receiveAccount/txHash/chainID/PairID/srcChainID
+This transaction status update every 60s.
+
+https://bridgeapi.anyswap.exchange/v2/history/details?params=0xe20921404818db879c179c1c968936e1aee34040abdc0cd215c4721d41f54fb2
+
+Old API: https://bridgeapi.anyswap.exchange/v2/getWithdrawHashStatus/receiveAccount/txHash/chainID/PairID/srcChainID
 
 Example: get the bitcoin withdraw transaction status.
 
