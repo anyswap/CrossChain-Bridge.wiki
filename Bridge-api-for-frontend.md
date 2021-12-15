@@ -277,9 +277,9 @@ https://bridgeapi.anyswap.exchange/v2/swapout/history/0x2D407dDb06311396fE14D4b4
 
 ### Terra bridge
 
-Terra bridge need to register the terra transaction to bridge API, then bridge will process this terra transaction. 
+Terra bridge need to register the terra transaction to bridge API, then bridge will process this terra transaction. Only need post transaction data from terra to fantom. 
 
-API endpoint：https://bridgeapi.anyswap.exchange/v3/records
+Post data to this API endpoint：https://bridgeapi.anyswap.exchange/v3/records
 
 ```
 const data = {
@@ -287,7 +287,7 @@ const data = {
       srcChainID: srcChainID,
       destChainID: destChainID,
       from: from,
-      version: (swapin/swapout),
+      version: swapin,
       value: value,
       to: to,
       symbol: symbol,
