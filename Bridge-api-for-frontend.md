@@ -274,3 +274,38 @@ https://bridgeapi.anyswap.exchange/v2/swapout/history/0x2D407dDb06311396fE14D4b4
     ]
 }
 ```
+
+### Terra bridge
+
+Terra bridge need to register the terra transaction to bridge API, then bridge will process this terra transaction. 
+
+API endpoint：https://bridgeapi.anyswap.exchange/v3/records
+
+```
+const data = {
+      hash: hash,
+      srcChainID: srcChainID,
+      destChainID: destChainID,
+      from: from,
+      version: (swapin/swapout),
+      value: value,
+      to: to,
+      symbol: symbol,
+      pairid: pairid
+    }
+```
+
+Example:
+```
+const data = {
+      hash: ‘50ebcdd2930168e84f1aeccc1336624ffec35c908a974927342e48a6ab19732d’,
+      srcChainID: ‘TERRA’,
+      destChainID: ‘250’,
+      from: ‘terra1vy9dkernemzq654c6ykwj866gzgx8jnyq74jd0’,
+      version: ‘swapin’,
+      value: ‘100000000’,
+      to: ‘0x94ae7192bfc5f578ca26c4c567f57e9654957603’,
+      symbol: ‘UST’,
+      pairid: ‘ustv5’
+    }
+```
