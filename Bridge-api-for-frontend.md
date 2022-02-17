@@ -12,7 +12,7 @@ Bridge interface:
 
    Multichain https://multichain.xyz/
 
-   Nerve https://app.nerve.fi/bridge
+   Spookyswap https://spookyswap.finance/bridge
 
 ## Chains supported
 
