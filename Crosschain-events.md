@@ -8,7 +8,7 @@
 User has sent token to MPC address, waiting for receipt on dest chain.
 
 | Param | Type | Description |
-| : | : | : |
+| - | - | - |
 | from | address | token sender |
 | to | address | token receiver, should be the MPC address |
 | value | uint256 | deposit amount |
@@ -19,7 +19,7 @@ User has sent token to MPC address, waiting for receipt on dest chain.
 - Event: `LogSwapin(bytes32 indexed txhash, address indexed account, uint amount)`
 
 | Param | Type | Description |
-| : | : | : |
+| - | - | - |
 | txhash | bytes32 | transaction hash of source chain deposit event |
 | account | address | address of the receiver |
 | amount | uint | receive amount |
@@ -32,7 +32,7 @@ User has sent token to MPC address, waiting for receipt on dest chain.
 User has burnt on dest chain, waiting for receipt on source chain.
 
 | Param | Type | Description |
-| : | : | : |
+| - | - | - |
 | account | address | token sender |
 | bindaddr | address | token receiver |
 | amount | uint | withdraw amount |
@@ -43,7 +43,7 @@ User has burnt on dest chain, waiting for receipt on source chain.
 - Event: `Transfer(address indexed from, address indexed to, uint256 value)` in which `from` is MPC address.
 
 | Param | Type | Description |
-| : | : | : |
+| - | - | - |
 | from | address | token sender, shoud be the MPC address |
 | to | address | token receiver |
 | value | uint256 | receive amount |
@@ -57,7 +57,7 @@ Event: `LogAnySwapOut(address indexed token, address indexed from, address index
 User has burnt his token or locked it in vault, waiting for receipt on target chain.
 
 | Param | Type | Description |
-| : | : | : |
+| - | - | - |
 | token | address | address of AnyswapERC20 on origin chain |
 | from | address | sender |
 | to | address | receiver |
@@ -71,7 +71,7 @@ User has burnt his token or locked it in vault, waiting for receipt on target ch
 - Event: `LogAnySwapIn(bytes32 indexed txhash, address indexed token, address indexed to, uint amount, uint fromChainID, uint toChainID)`
 
 | Param | Type | Description |
-| : | : | : |
+| - | - | - |
 | txhash | bytes32 | transaction hash of the crosschain transfer on origin chain |
 | token | address | address of AnyswapERC20 on target chain |
 | to | address | receiver |
